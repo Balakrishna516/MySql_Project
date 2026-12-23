@@ -5,7 +5,10 @@
 The Online Job Portal Management System is a database management project developed using MySQL. The project is designed to provide a platform where job seekers can search and apply for jobs, employers can post vacancies, and administrators can manage the entire system efficiently.
 
 This project demonstrates the practical implementation of database concepts such as tables, relationships, indexes, views, triggers, and user role management.
-
+---
+ER-Diagram
+<img src="https://raw.githubusercontent.com/Balakrishna516/MySql_Project/29b08470788ea8f339cb2491292432c9b3f31267/Online_Job_Portal_ER_Diagram.png" alt="">
+---
 ---
 ## Objectives
 
